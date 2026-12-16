@@ -200,6 +200,10 @@ go test -fuzz FuzzRoundTrip -fuzztime 30s .
 go test -bench . .
 ```
 
+## Como contribuir
+
+Veja [CONTRIBUTING.pt-BR.md](CONTRIBUTING.pt-BR.md).
+
 ## Licença
 
 [MIT](LICENSE)
