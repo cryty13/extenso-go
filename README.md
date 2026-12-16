@@ -16,6 +16,8 @@ extenso.Percent("12,5")             // "doze vírgula cinco por cento"
 extenso.Parse("mil e duzentos")     // 1200
 ```
 
+The strings in the comments are the library's output, which is always Portuguese text: `Number(1234)` returns "mil duzentos e trinta e quatro" (one thousand two hundred and thirty-four).
+
 Brazilian contracts, receipts, powers of attorney and checks write amounts in words. This package gets the edge cases right: "cem" vs "cento e um", "mil" (never "um mil"), "um milhão de reais", gender agreement, and where the "e" goes.
 
 ## Install
