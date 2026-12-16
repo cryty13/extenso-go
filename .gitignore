@@ -1,0 +1,10 @@
+# binários e artefatos de teste
+*.test
+*.out
+coverage.*
+/bin/
+
+# editores e sistema
+.idea/
+.vscode/
+.DS_Store
